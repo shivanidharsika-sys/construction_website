@@ -1,0 +1,7 @@
+{
+  "name": "AURELIA ",
+  "description": "A high-end construction and architectural firm website featuring cinematic animations, premium design, and elegant portfolio showcases.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
